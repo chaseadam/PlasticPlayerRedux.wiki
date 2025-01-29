@@ -1,0 +1,1 @@
+ndef library handles built in schemes in URI type. That means we can use "http://" and "https://" built in schemes for tidal links to pass to LMS
